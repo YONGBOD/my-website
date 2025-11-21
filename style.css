@@ -1,0 +1,148 @@
+/* 全局基础样式 */
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f5f5f5;
+    color: #222;
+  }
+  
+  /* 通用容器：控制页面最大宽度和左右居中 */
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  
+  /* 顶部导航 / 头部 */
+  .site-header {
+    background: #202124;
+    color: #fff;
+    padding: 24px 0 20px;
+  }
+  
+  .site-title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+  }
+  
+  .site-subtitle {
+    margin: 8px 0 0;
+    font-size: 14px;
+    text-align: center;
+    opacity: 0.85;
+  }
+  
+  /* 主体区域 */
+  .site-main {
+    padding: 32px 0 48px;
+  }
+  
+  /* 顶部 Hero 区：简单的欢迎语 */
+  .hero {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  
+  .hero h2 {
+    margin: 0 0 8px;
+    font-size: 24px;
+  }
+  
+  .hero p {
+    margin: 0;
+    color: #555;
+  }
+  
+  /* 关于 + 照片 的布局 */
+  .intro-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    /* 大屏时左右排，后面用媒体查询控制小屏改成上下排 */
+  }
+  
+  /* 卡片通用样式 */
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  }
+  
+  /* 左侧 about 宽一点，右侧照片窄一点 */
+  .about {
+    flex: 3;
+  }
+  
+  .photo-card {
+    flex: 2;
+  }
+  
+  /* 标题层级优化 */
+  .about h3,
+  .photo-card h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+  
+  .about h4 {
+    margin-top: 16px;
+    margin-bottom: 8px;
+  }
+  
+  /* 列表样式 */
+  .about ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  
+  /* 照片样式 */
+  .profile-photo {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+  
+  /* 页脚 */
+  .site-footer {
+    border-top: 1px solid #e0e0e0;
+    padding: 16px 0 24px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    background: #f5f5f5;
+  }
+  
+  /* 链接样式（以后用得到） */
+  a {
+    color: #0070f3;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  /* —— 响应式：小屏幕（手机）时改成上下排 —— */
+  @media (max-width: 768px) {
+    .intro-layout {
+      flex-direction: column;
+    }
+  
+    .site-main {
+      padding: 24px 0 32px;
+    }
+  
+    .card {
+      padding: 20px;
+    }
+  }
+  
